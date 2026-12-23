@@ -1,0 +1,3 @@
+# Repositories whose project provisioning may write deploy settings into this repository, and let it deploy to their
+# project. One per line. The shared provisioning workflow reads this file from the default branch.
+bcc-code/bmm-web-infra
